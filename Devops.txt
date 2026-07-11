@@ -1,24 +1,24 @@
-Devops is a culture / Software developement approach , which involves continueosly combing the code , continueosly testing the code ,
+Devops is a culture / Software development approach , which involves continuously combining the code , continuously testing the code ,
 
-continueosly integrating the tools , continueosly deploying the applications, continueosly monitoring the applications through out entire 
+continuously integrating the tools , continuously deploying the applications, continuously monitoring the applications through out entire 
 
 its software developement life cycle.
 
 ===================================================================================================
 
-Continueos Integration :
+Continuous Integration :
 
-CI means continueosly developing the code , continueosly combining the code, so that we can fix the bugs as per the time line 
+CI means continuously developing the code , continuously combining the code, so that we can fix the bugs as per the time line 
 and also we can reduce the time during the release in your line.
 
 
-Continueos Delivery: ( Manual approach)
+Continuous Delivery: ( Manual approach)
 
-It is nothing but what ever we generate the package into your environment. suppose If I want continueosly delivery into each and 
+It is nothing but what ever we generate the package into your environment. suppose If I want continuous delivery into each and 
 every environment. If we can do review and then we can deploy into the environment. 
 
 
-continueos Deployment :( with out manual)
+continous Deployment :( with out manual)
 
 CD is peace of practice to design ensure the code can be rapidly or safely deployed into live environment production by delivering each 
 and every change in the production.
@@ -44,7 +44,7 @@ Devops workflow / Jenkins work flow :
 
 ===========================
 
-SDLC : software developement life cycle
+SDLC : software development life cycle
 
 1. waterfall model (dev and client )--->> 24/7 --->> end user-->> issues-->> overcome  ==>>> Manual approach.
 
@@ -58,9 +58,9 @@ GIT , MAVEN , TOMCAT , JENKINS , SONARQUBE , NEXUS , ANSIBLE , DOCKER , KUBERNET
 Devops: ??  --->>> Automation tools ==>> devops engineer.
 
 
-Devops is a culture / Software developement approach , which involves continueosly combing the code , continueosly testing the code ,
+Devops is a culture / Software developement approach , which involves continuously combining the code , continuously testing the code ,
 
-continueosly integrating the tools , continueosly deploying the applications, continueosly monitoring the applications through out entire 
+continuously integrating the tools , continuously deploying the applications, continuously monitoring the applications through out entire 
 
 its software developement life cycle.
 
@@ -69,7 +69,7 @@ dev --->> code --->> github(push) --->> time save , bugs fix easy
 
 deploying the applications --->> DEV / QA / UAT / PROD
 
-cloudwatch , newrelic , datadog , Nagious, grafana , prometheous--->>> moniroing tools..
+cloudwatch , newrelic , datadog , Nagious, grafana , Prometheus --->>> monitoring tools..
 
 Dev (java) testers(test) ops (ours)====>> CI , CD , CM
 
