@@ -1,6 +1,6 @@
-Devops is a culture / Software development approach , which involves continuously combining the code , continuously testing the code ,
+Devops is a culture / Software development approach, which involves continuously combining the code, continuously testing the code,
 
-continuously integrating the tools , continuously deploying the applications, continuously monitoring the applications through out entire 
+continuously integrating the tools, continuously deploying the applications, continuously monitoring the applications through out entire 
 
 its software developement life cycle.
 
@@ -8,7 +8,7 @@ its software developement life cycle.
 
 Continuous Integration :
 
-CI means continuously developing the code , continuously combining the code, so that we can fix the bugs as per the time line 
+CI means continuously developing the code, continuously combining the code, so that we can fix the bugs as per the time line 
 and also we can reduce the time during the release in your line.
 
 
